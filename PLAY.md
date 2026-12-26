@@ -17,16 +17,18 @@
 
 Both editions use the same `Franco.marker`. Each edition stores progress and credentials separately. Keep a copy of the data package and export your save before upgrading.
 
-- **Windows x64 B4** — Extract to a new folder and run `HLEIG-Online.exe`. Choose **Import Franco.marker** or use **Locate game data** to select an extracted folder containing the marker. Both editions support campaign and LAN play.
-- **Android arm64 B4** — Install the APK for your edition and select **Import Franco.marker** in the launcher. Pick the archive in the system file picker. Import it once per edition and wait for the ready message. Back up your save and use a matching signature for in-place upgrades.
-- **iOS Godot AOT test build** — Extract the package on your computer. Copy the entire `Franco` folder into **Files → On My iPhone → Dead Space Ignition Port**. Keep the existing `Saves` folder. Wait for the copy to finish before choosing **Play Campaign** or **Join Room**. Avoid an extra `Franco/Franco` layer. Device verification is still in progress.
+- **Windows x64 B5** — Extract to a new folder and run `HLEIG-Online.exe`. Choose **Import Franco.marker** or use **Locate game data** to select an extracted folder containing the marker. Both editions support campaign and LAN play.
+- **Android arm64 B5** — Install the APK for your edition and select **Import Franco.marker** in the launcher. Pick the archive in the system file picker. Import it once per edition and wait for the ready message. Back up your save and use a matching signature for in-place upgrades.
+- **iOS Godot AOT test build** — Sign the IPA yourself and keep file sharing enabled. Copy `Franco.marker` to the app root under **Files → On My iPhone → Dead Space Ignition Port**. Tap **Import Franco.marker** in the lobby. Keep existing saves. Requires iOS 16.3 or later.
+
+**Controllers and vibration** — Controller vibration defaults to on. Device vibration defaults to off. With the assistant enabled, click both sticks on Windows or use MODE on Android if the controller sends that key.
 
 See [How to get Franco.marker](https://github.com/SomJsA/HLEIG-Franco-Tools/blob/main/HOW_TO_GET_FRANCO.md) to prepare a package from game files you have permission to use.
 
 <a id="campaign"></a>
 ## Campaign and assistant
 
-The following steps use Android Godot B4. To start on Android Xbox, select **Start game**. The launcher follows the system language.
+The following steps use Android Godot B5. To start on Android Xbox, select **Start game**. The launcher follows the system language.
 
 1. Tap **Play Campaign**. At the title, tap **Start** near the bottom of the screen. On **CREATE SAVE**, choose **Create new game data**, press the green **A** button and wait for **SUCCESS**.
 2. Choose **Ignition**. Select **Continue** if you have a save. To take a break, use **Pause** in the game, then choose **Resume Game** in the pause menu.
@@ -38,7 +40,7 @@ The following steps use Android Godot B4. To start on Android Xbox, select **Sta
 
 ### Android navigation preview
 
-The separate preview follows the system language. Game dialogue, videos and native menus keep the language of the game data. For B4, follow the steps above.
+The separate preview follows the system language. Game dialogue, videos and native menus keep the language of the game data. For B5, follow the steps above.
 
 | Task | English | 简体中文 |
 | --- | --- | --- |
@@ -59,14 +61,14 @@ Browsing chapters, switching routes and tapping a card only change the preview. 
 A **Locked** card shows its location and type. Its image and confirmation button stay hidden. The campaign records progress even when the assistant is off.
 
 - **Cutscenes** unlock near the end of playback. Leaving early keeps the card locked.
-- **Story choices** unlock when you see the options. Select 15, 2A5 or 2B4 and tap **Confirm Jump** to return to the prompt. You decide which route to take.
+- **Story choices** unlock when you see the options. Select 15, 2A5 or 2B5 and tap **Confirm Jump** to return to the prompt. You decide which route to take.
 - **Minigames** unlock when the playable screen appears. To skip the current game, open the assistant and use **Hold to Skip Minigame**. That action works independently of the Story Tree.
 
-Godot keeps viewing history in the app, separate from saves. Old saves, LAN templates and imported save ZIPs do not fill it in. Xbox B4 lets you jump to unseen films and minigames. Check your selection for spoilers before confirming.
+Both editions track viewed scenes and played minigames. Old saves do not automatically fill in viewing history.
 
 ### Windows assistant and chapter tabs preview
 
-Start either Windows B4 edition from `HLEIG-Online.exe`.
+Start either Windows B5 edition from `HLEIG-Online.exe`.
 
 1. Tick **Enable assistant** and select **Play campaign**. To browse first, open **Story tree** from the launcher and close it when finished.
 2. Press **F7** in the game and choose **Open Story Tree**. Choose a chapter on the top row. Chapter 2 has routes 2A and 2B. Chapter 3 has routes 3A through 3D. Changing tabs moves the view. When you return to a chapter, the tree remembers the last route you viewed in this session.
@@ -77,7 +79,7 @@ Change the language in the launcher. Use **Open save folder** to back up this ed
 
 ### iPhone bilingual lobby preview
 
-Choose **Play Campaign** for single player. To join a LAN host, open **Local Network**, choose **Paste Invitation**, check the full invitation and tap **Join Room**. Allow local network access when iOS asks. Wait for the host to approve your request, then tap **Ready**. R16.7 uses the English labels.
+Choose **Play Campaign** for single player. To join a LAN host, open **Local Network**, choose **Paste Invitation**, check the full invitation and tap **Join Room**. Allow local network access when iOS asks. Wait for the host to approve your request, then tap **Ready**. Button labels depend on your system language.
 
 The preview hides the invitation field while the room is active. **Diagnostics** temporarily replaces the room controls. Tap **Close** to return to the same room.
 
@@ -127,7 +129,7 @@ Use **Leave room** to exit. The room closes when the host leaves. If the guest l
 <a id="server"></a>
 ## Community servers
 
-**B4 test scope** — Campaign and LAN. The sections below cover self-hosted services and later account-enabled builds.
+**B5 test scope** — Campaign, LAN, and pairing with a compatible self-hosted account service.
 
 Internet access starts disabled on supported Windows and Android builds. Both players need the same server.
 
@@ -135,7 +137,7 @@ Check which sign-in method your operator supports. Enter the full HTTPS address 
 
 ### New candidates with Player account
 
-1. Open **Custom server**, choose **Player account** and enter the game address, for example `https://example.org/hleig`. Choose **Open player center**. Verify that the operator's site opens at `/accounts/`. The example address is a placeholder.
+1. Open **Custom server**, choose **Player account** and enter the game address, for example `https://example.org/hleig`. Choose **Open Account Center**. Verify that the operator's site opens at `/accounts/`. The example address is a placeholder.
 2. Choose a unique username and password. Keep your player ID. Signup sends no email. An optional recovery address can also be added later under **Account security**. In **My games**, choose **Dead Space Ignition**. Keep the default game ID or request a leaderboard name. Only approved names appear publicly.
 3. Generate a pairing code and enter it in your launcher within five minutes. Use your password and email codes only in the Account Center. **Account security** lists devices across games. Revoking a single device preserves scores.
 4. Choose **Reset password** and enter your username or player ID and recovery email. Older accounts can use their verified email. Only resets send a code. You need a recovery address for self-service resets. Previous sessions and device grants expire. Pair again to reconnect.

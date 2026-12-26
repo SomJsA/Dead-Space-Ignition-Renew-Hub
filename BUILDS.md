@@ -6,6 +6,15 @@
 Find the exact filename below and compare the full SHA-256 digest before extracting.
 
 ```text
+25d797d2b875e05d05bc193022418d1474ea99c5ac6dc4228a2f31b16c4933e8  somjs-dead-space-ignition-port-xbox-windows-x64-B5.zip
+eb553644008b0890df68038e4a27692b7043c3cc7f0b8613782ef7601badddf9  somjs-dead-space-ignition-port-xbox-android-arm64-B5.apk
+52da37bba9d110ed0fcb3b99833be16df54c18218fb39e822c538ae1b122b013  somjs-dead-space-ignition-port-xbox-B5-Source.zip
+59030a3eda822cf745748d881c77ff73e9d8418e5a374daff29e2ddb9360d393  somjs-dead-space-ignition-port-xbox-B5-SHA256SUMS.txt
+12e440a909779d89cc66db2460424ad652f07d33a8dbe8bf62fda13d216f37ac  somjs-dead-space-ignition-port-godot-windows-x64-B5.zip
+2dacd2de0abbd8f47709d44ba44050322fb17bd9e1979eb4dedf73e84ee6bdf4  somjs-dead-space-ignition-port-godot-android-arm64-B5.apk
+c94cf70085cc267b165af410646e5f6318c9c557c541b9a5139b98e2e4cd8fe4  somjs-dead-space-ignition-port-godot-B5-Source.zip
+dee06f5f9781409f195238af8d18a64159061253cacb6fa5df990b7519a78941  somjs-dead-space-ignition-port-godot-ios-arm64-B5-unsigned.ipa
+18ec6339ad8843a92e3ef1fcddb073524264e54e4c512e5be6b4256714e758c3  somjs-dead-space-ignition-port-godot-B5-SHA256SUMS.txt
 04c94d04a1c67dc8fe09f044aef275fcdc8c63bddaf4b0bf38ae909dcb2f66c0  HLEIG-Xbox-Windows-x64-B4.zip
 bdad099fab6d21511b9ce8147f393c69e66d8c0c6198ebdfdd6f828619d2936c  HLEIG-Xbox-Android-arm64-B4.apk
 01cbab38516eb5b4282288eda7878dc7c883a348b792999784316057102d80ac  HLEIG-Xbox-B4-Source.zip
@@ -37,6 +46,9 @@ sha256sum HLEIG-Godot-Linux-x64-LAN-Test-Build-1.tar.gz
 ```
 
 ## 版本说明 · Build notes
+
+- **B5**　五端手柄、独立振动开关、存档迁移、账号配对及 iOS 自签。设备振动默认关。真实手柄和振感仍需实测。
+  Controller input on five targets, independent vibration settings, save transfer, account pairing and a self-signed iOS option. Device vibration starts off. Real controller play and haptics still need testing.
 
 - **Godot Windows B4 R1**　联机运行时结束后退出游戏窗口，让启动器恢复大厅。安卓版沿用同一份 B4 APK。
   When the LAN runtime ends, the Windows game window closes so the launcher can show the lobby. The Android B4 APK is unchanged.
