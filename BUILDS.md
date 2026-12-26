@@ -2,10 +2,18 @@
 
 [返回首页 / Home](README.md)
 
-以下为逐个文件核对的 SHA-256。下载后按文件名查找对应的整行。  
+以下为逐个文件核对的 SHA-256。下载后按文件名查找对应的整行。
 Find the exact filename below and compare the full SHA-256 digest before extracting.
 
 ```text
+04c94d04a1c67dc8fe09f044aef275fcdc8c63bddaf4b0bf38ae909dcb2f66c0  HLEIG-Xbox-Windows-x64-B4.zip
+bdad099fab6d21511b9ce8147f393c69e66d8c0c6198ebdfdd6f828619d2936c  HLEIG-Xbox-Android-arm64-B4.apk
+01cbab38516eb5b4282288eda7878dc7c883a348b792999784316057102d80ac  HLEIG-Xbox-B4-Source.zip
+dee75816716f85c5d843378cb23956bbc882bbbf958bc636b9f955d986af251d  HLEIG-Xbox-B4-SHA256SUMS.txt
+27083169c64ef765fa6cc71b4cf9d1d763da837d0d51311606ca13944f27a26d  HLEIG-Godot-Windows-x64-B4.zip
+b51e976ab7ed340702e0f9f60289b11921bba285da40065133a868273b0956be  HLEIG-Godot-Android-arm64-B4.apk
+88fb1e52e2865f574943a3771ee18d2f8732ed044f8e3277b85f591377bd8b86  HLEIG-Godot-B4-Source.zip
+099d3c12b588fbedc67aeb089388d822aaab7e7f02f6f568fd55474b6d63d8e3  HLEIG-Godot-B4-SHA256SUMS.txt
 593538b55b21f6106420963a3746c720658b28d7b450a44f151477e431cb9cc4  HLEIG-Xbox-Windows-x64-LAN-Test-Build-3.zip
 99a161fdfc8015e87e3d2228dc046f55a89dffca7250f13bd0354b294447a62d  HLEIG-Xbox-Windows-x64-LAN-Test-Build-3-Source.zip
 a71228e2fb06dbfd02ce7561068c39c8688166a01a1d14c5c987301ef32825de  HLEIG-Xbox-Linux-x64-LAN-Test-Build-1.tar.gz
@@ -13,12 +21,13 @@ e922055b61f39f5487cebf5113b9fa5888f91df4edd13636aa80ee77cc691126  HLEIG-Godot-Wi
 77fc1d1210b6235b662d04072cb226f7c9294a43e694c0ae6f34c8c5e40c9a7f  HLEIG-Godot-Windows-x64-LAN-Test-Build-3-Source.zip
 6d657a743e929d334dabc4b9a1652237620ec6646fc49bb66d5579970a91e3f3  HLEIG-Godot-Linux-x64-LAN-Test-Build-1.tar.gz
 6a6f23e4898cd7329827f5c63f806b1b76f144d7fb12ac6007b57bd28f2b71c1  HLEIG-Community-Server-Test-1.zip
+479979b80bf30073169b8458dd08e7967a33dc76bcd3fce6055bbffe6be31cb6  HLEIG-Franco-Tools-v0.1.0.zip
 ```
 
 **Windows · PowerShell**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\HLEIG-Xbox-Windows-x64-LAN-Test-Build-3.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\HLEIG-Xbox-Windows-x64-B4.zip
 ```
 
 **Linux**
@@ -29,16 +38,24 @@ sha256sum HLEIG-Godot-Linux-x64-LAN-Test-Build-1.tar.gz
 
 ## 版本说明 · Build notes
 
-- **Windows x64 · [Xbox B3](https://github.com/SomJsA/Dead-Space-Ignition-Port/releases/tag/lan-test-build-3) / [Godot B3](https://github.com/SomJsA/HLEIG-Godot/releases/tag/lan-test-build-3)**　从 `HLEIG-Online.exe` 进入。双端在同一台 Windows 主机的虚拟网卡上交换房主，每方向 139 帧输入和棋盘状态一致。快速匹配单独在本机服务器上测到双方进入加载。Godot B3 仅含联机入口。  
+- **Godot Windows B4 R1**　联机运行时结束后退出游戏窗口，让启动器恢复大厅。安卓版沿用同一份 B4 APK。
+  When the LAN runtime ends, the Windows game window closes so the launcher can show the lobby. The Android B4 APK is unchanged.
+
+- **B4 · Windows x64 / Android arm64**　两个前端均含战役和局域网硬件破解 MP1 第 1 关。Godot 按观看记录解锁，移植版可直接跳到未观看影片。Windows 双端已验证放置、旋转和棋盘同步。Android Godot 房主与 Windows 移植版客席已实测开房、放镜、旋转和重新建房。实体双端操作和全路线通关待测。
+  Both editions include the campaign and LAN Hardware Crack MP1, level 1. Godot gates replays by viewing history. The Port can jump to unseen films. Windows peers synchronized mirror placement and rotation. An Android Godot host and a Windows Port guest tested room creation, mirror actions and a fresh room. Two-player physical input and full campaign routes remain unverified.
+- **B4 源码 / Source**　源码包含本轮改动及校验工具，完整重编需另备引擎、SDK、宿主工程与自有游戏数据。
+  Source archives include the changes and verification tools. A complete rebuild needs the engine, SDK, host checkout and your own game data.
+
+- **Windows x64 · [Xbox B3](https://github.com/SomJsA/Dead-Space-Ignition-Port/releases/tag/lan-test-build-3) / [Godot B3](https://github.com/SomJsA/HLEIG-Godot/releases/tag/lan-test-build-3)**　从 `HLEIG-Online.exe` 进入。双端在同一台 Windows 主机的虚拟网卡上交换房主，每方向 139 帧输入和棋盘状态一致。快速匹配单独在本机服务器上测到双方进入加载。Godot B3 仅含联机入口。
   Launch `HLEIG-Online.exe`. Both host roles matched across 139 input and board frames each on one Windows machine using a virtual adapter. Quick match reached loading on a local server. Godot B3 is multiplayer-only.
-- **[移植版 / Port · Linux B1](https://github.com/SomJsA/Dead-Space-Ignition-Port/releases/tag/lan-test-build-1) · [Godot · Linux B1](https://github.com/SomJsA/HLEIG-Godot/releases/tag/lan-test-build-1)**　需 Python 3.10+、iproute2 和图形运行库。先运行 `python3 lan/lan_play.py interfaces` 查看网卡。  
+- **[移植版 / Port · Linux B1](https://github.com/SomJsA/Dead-Space-Ignition-Port/releases/tag/lan-test-build-1) · [Godot · Linux B1](https://github.com/SomJsA/HLEIG-Godot/releases/tag/lan-test-build-1)**　需 Python 3.10+、iproute2 和图形运行库。先运行 `python3 lan/lan_play.py interfaces` 查看网卡。
   Requires Python 3.10+, iproute2 and graphics libraries. List adapters with `python3 lan/lan_play.py interfaces`.
-- **[Server Test 1](https://github.com/SomJsA/HLEIG-Ignition-Private-Server/releases/tag/community-server-test-1)** · Python 源码即运行包。服务器无需 `Franco.marker`。现有服务升级前须保留数据库、配置和备份。  
+- **[Server Test 1](https://github.com/SomJsA/HLEIG-Ignition-Private-Server/releases/tag/community-server-test-1)** · Python 源码即运行包。服务器无需 `Franco.marker`。现有服务升级前须保留数据库、配置和备份。
   The Python source package is runnable without game data. Preserve your database, configuration and backups when upgrading.
 
 ## 联机提示 · Connection tips
 
-Windows B3 的房主可以改用空闲端口。把复制的整段邀请粘到加入界面的地址框，或分别输入 IPv4、端口和 12 位房间码。房主批准后双方准备。仅在可信子网上打开房间码广播。
+Windows B4 的房主可以改用空闲端口。把复制的整段邀请粘到加入界面的地址框，或分别输入 IPv4、端口和 12 位房间码。房主批准后双方准备。仅在可信子网上打开房间码广播。
 
 If the default port is busy, the host can choose another one. Paste the invitation into the address field, or enter the IPv4 address, port and 12-character code manually. Both players ready up after the host approves. Share codes by broadcast only on trusted networks.
 
