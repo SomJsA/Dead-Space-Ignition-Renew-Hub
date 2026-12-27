@@ -5,6 +5,22 @@
 以下为逐个文件核对的 SHA-256。下载后按文件名查找对应的整行。
 Find the exact filename below and compare the full SHA-256 digest before extracting.
 
+## B5 Windows 勘误 / Windows corrections
+
+两个 B5 Windows 包的内层目录、启动器标题和 `START-HERE.txt` 仍显示 B4。请按下载文件名及下方 SHA-256 确认 B5，解压后直接运行 `HLEIG-Online.exe`。用各自的启动器打开存档目录。
+
+Both B5 Windows bundles still show B4 in the inner directory, launcher title, and `START-HERE.txt`. Identify B5 by the download filename and its SHA-256 below. Extract the bundle and run `HLEIG-Online.exe`. Open the save folder from the launcher for that edition.
+
+两个 B5 源码包的 Windows 构建命令应为下面一行。在已解压的 `B5` 目录运行。
+
+Use the following corrected Windows build command for either B5 source bundle. Run it from the extracted `B5` directory.
+
+```powershell
+.\windows\build-windows-launcher.ps1 -Online -Output .\out\HLEIG-Online.exe
+```
+
+## SHA-256
+
 ```text
 25d797d2b875e05d05bc193022418d1474ea99c5ac6dc4228a2f31b16c4933e8  somjs-dead-space-ignition-port-windows-x64-B5.zip
 eb553644008b0890df68038e4a27692b7043c3cc7f0b8613782ef7601badddf9  somjs-dead-space-ignition-port-android-arm64-B5.apk
@@ -30,6 +46,7 @@ e922055b61f39f5487cebf5113b9fa5888f91df4edd13636aa80ee77cc691126  HLEIG-Godot-Wi
 77fc1d1210b6235b662d04072cb226f7c9294a43e694c0ae6f34c8c5e40c9a7f  HLEIG-Godot-Windows-x64-LAN-Test-Build-3-Source.zip
 6d657a743e929d334dabc4b9a1652237620ec6646fc49bb66d5579970a91e3f3  HLEIG-Godot-Linux-x64-LAN-Test-Build-1.tar.gz
 6a6f23e4898cd7329827f5c63f806b1b76f144d7fb12ac6007b57bd28f2b71c1  HLEIG-Community-Server-Test-1.zip
+3e931a11a6c2e402de4bcf372d3be226670eaa651dea2467f12f744cd8407803  HLEIG-Franco-Tools-v0.2.0.zip
 479979b80bf30073169b8458dd08e7967a33dc76bcd3fce6055bbffe6be31cb6  HLEIG-Franco-Tools-v0.1.0.zip
 ```
 
