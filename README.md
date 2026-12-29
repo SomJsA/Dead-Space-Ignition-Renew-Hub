@@ -7,9 +7,9 @@
 
 Choose the **Port** for the original renderer, or **Godot** for a rebuilt front end using the same game logic. Download the **Server** only if you want to host rooms or leaderboards.
 
-## 私有测试 · Windows B5-W1 / Android v69
+## Public candidate · Windows B5-W1 / Android v69
 
-**仅限受邀测试，请勿转发。** Please keep these builds private.
+**公开候选 / Public candidate.**
 
 当前测试构建需要对应私有仓库的读取权限。若链接显示 404，先确认已登录获邀的 GitHub 账号。
 These test builds require read access to the linked private repositories. If a link returns 404, sign in with the invited GitHub account.
@@ -17,13 +17,20 @@ These test builds require read access to the linked private repositories. If a l
 | 项目 / Project | 测试构建 / Test builds | 源码 / Source |
 | --- | --- | --- |
 | **port** · 移植版 / Original Xbox renderer | [Windows x64 · W1](https://github.com/SomJsA/Dead-Space-Ignition-Port/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-port-windows-x64-B5-W1.zip) · [Android arm64 · v69](https://github.com/SomJsA/Dead-Space-Ignition-Port/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-port-android-arm64-rc2-v69.apk) · [SHA-256](https://github.com/SomJsA/Dead-Space-Ignition-Port/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-port-B5-W1-A69-SHA256SUMS.txt) | [说明 / Release](https://github.com/SomJsA/Dead-Space-Ignition-Port/releases/tag/lan-test-build-5-w1-a69) · [源码 / Source](https://github.com/SomJsA/Dead-Space-Ignition-Port/tree/lan-test-build-5-w1-a69/B5) · [增量 ZIP / Overlay](https://github.com/SomJsA/Dead-Space-Ignition-Port/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-port-B5-W1-A69-Source.zip) |
-| **godotremake** · Godot 版 / Godot front end | [Windows x64 · W1](https://github.com/SomJsA/HLEIG-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-windows-x64-B5-W1.zip) · [Android arm64 · v69](https://github.com/SomJsA/HLEIG-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-android-arm64-rc2-v69.apk) · [SHA-256](https://github.com/SomJsA/HLEIG-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-B5-W1-A69-SHA256SUMS.txt) | [说明 / Release](https://github.com/SomJsA/HLEIG-Godot/releases/tag/lan-test-build-5-w1-a69) · [源码 / Source](https://github.com/SomJsA/HLEIG-Godot/tree/lan-test-build-5-w1-a69/B5) · [增量 ZIP / Overlay](https://github.com/SomJsA/HLEIG-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-B5-W1-A69-Source.zip) |
+| **godotremake** · Godot 版 / Godot front end | [Windows x64 · W1](https://github.com/SomJsA/HLEIG-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-windows-x64-B5-W1-public.zip) · [Android arm64 · v69](https://github.com/SomJsA/HLEIG-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-android-arm64-public.apk) · [SHA-256](https://github.com/SomJsA/HLEIG-Godot/releases/download/lan-test-build-5-w1-a69/PUBLIC-SHA256SUMS.txt) | [说明 / Release](https://github.com/SomJsA/HLEIG-Godot/releases/tag/lan-test-build-5-w1-a69) · [源码 / Source](https://github.com/SomJsA/HLEIG-Godot/tree/lan-test-build-5-w1-a69/B5) · [增量 ZIP / Overlay](https://github.com/SomJsA/HLEIG-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-public-Source.zip) |
 | **自建服务器** · Community server | [Python 3.10+ · Test 1](https://github.com/SomJsA/HLEIG-Ignition-Private-Server/releases/download/community-server-test-1/HLEIG-Community-Server-Test-1.zip) · [部署 / Setup](https://github.com/SomJsA/HLEIG-Ignition-Private-Server/blob/community-server-test-1/SOURCE_RELEASE.md) | [对应源码 / Source](https://github.com/SomJsA/HLEIG-Ignition-Private-Server/tree/community-server-test-1) · [版本 / Releases](https://github.com/SomJsA/HLEIG-Ignition-Private-Server/releases) |
 | **Franco 数据工具** · Data builder | [Python 3.10+ · v0.2.0](https://github.com/SomJsA/HLEIG-Franco-Tools/releases/tag/v0.2.0) | [How to get `Franco.marker`](https://github.com/SomJsA/HLEIG-Franco-Tools/blob/v0.2.0/HOW_TO_GET_FRANCO.md) · [源码 / Source](https://github.com/SomJsA/HLEIG-Franco-Tools/tree/v0.2.0) |
 
 [玩家手册 · 导入数据、战役和联机](PLAY.zh-CN.md)　·　[Player guide](PLAY.md)　·　[服主手册 / Hosting](HOST.md)　·　[下载校验与版本说明 / Checksums & build notes](BUILDS.md)
 
 [旧版存档 · 早期 iOS 和 Linux 下载 / Earlier builds including iOS and Linux](https://github.com/SomJsA/HLEIG/tree/test-build-5)
+
+## 仓库结构 · Repository layout
+
+- **主仓库 / Main**　[HLEIG](https://github.com/SomJsA/HLEIG) contains the bilingual hub, downloads and guides.
+- **客户端副仓库 / Client repositories**　[port](https://github.com/SomJsA/Dead-Space-Ignition-Port) and [godotremake](https://github.com/SomJsA/HLEIG-Godot) contain their own source overlays and binaries.
+- **服务副仓库 / Service repository**　[Community Server](https://github.com/SomJsA/HLEIG-Ignition-Private-Server) contains the optional server.
+- **数据工具副仓库 / Data-tool repository**　[Franco Tools](https://github.com/SomJsA/HLEIG-Franco-Tools) builds user-supplied marker data.
 
 ## 开始前 · Before you play
 
