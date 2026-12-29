@@ -7,12 +7,12 @@
 
 Choose the **Port** for the original renderer, or **Godot** for a rebuilt front end using the same game logic. Download the **Server** only if you want to host rooms or leaderboards.
 
-## Private test candidate · Windows B5-W1 / Android v69
+## Public test candidate · Windows B5-W1 / Android v69
 
-**私有测试候选 / Private test candidate.**
+**公开测试候选 / Public test candidate.**
 
-当前测试构建仍是私有预发布，需要对应私有仓库的读取权限。若链接显示 404，先确认已登录获邀的 GitHub 账号。
-These test builds require read access to the linked private repositories. If a link returns 404, sign in with the invited GitHub account.
+这些测试构建现已公开，可直接下载。
+These test builds are public and can be downloaded directly.
 
 | 项目 / Project | 测试构建 / Test builds | 源码 / Source |
 | --- | --- | --- |
