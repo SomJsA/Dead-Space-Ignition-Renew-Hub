@@ -23,11 +23,11 @@ These test builds require read access to the linked private repositories. If a l
 
 [玩家手册 · 导入数据、战役和联机](PLAY.zh-CN.md)　·　[Player guide](PLAY.md)　·　[服主手册 / Hosting](HOST.md)　·　[下载校验与版本说明 / Checksums & build notes](BUILDS.md)
 
-[旧版存档 · 早期 iOS 和 Linux 下载 / Earlier builds including iOS and Linux](https://github.com/SomJsA/HLEIG/tree/test-build-5)
+[旧版存档 · 早期 iOS 和 Linux 下载 / Earlier builds including iOS and Linux](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Hub/tree/test-build-5)
 
 ## 仓库结构 · Repository layout
 
-- **主仓库 / Main**　[HLEIG](https://github.com/SomJsA/HLEIG) contains the bilingual hub, downloads and guides.
+- **主仓库 / Main**　[Dead-Space-Ignition-Renew-Hub](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Hub) contains the bilingual hub, downloads and guides.
 - **客户端副仓库 / Client repositories**　[port](https://github.com/SomJsA/Dead-Space-Ignition-Port) and [godotremake](https://github.com/SomJsA/HLEIG-Godot) contain their own source overlays and binaries.
 - **服务副仓库 / Service repository**　[Community Server](https://github.com/SomJsA/HLEIG-Ignition-Private-Server) contains the optional server.
 - **数据工具副仓库 / Data-tool repository**　[Franco Tools](https://github.com/SomJsA/HLEIG-Franco-Tools) builds user-supplied marker data.
