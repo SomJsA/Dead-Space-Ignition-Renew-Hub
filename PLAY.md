@@ -17,8 +17,8 @@
 
 Both editions use the same `Franco.marker`. Each edition stores progress and credentials separately. Keep a copy of the data package and export your save before upgrading.
 
-- **Windows x64 B5** — Extract to a new folder and run `HLEIG-Online.exe`. Choose **Import Franco.marker** or use **Locate game data** to select an extracted folder containing the marker. Both editions support campaign and LAN play.
-- **Android arm64 B5** — Install the APK for your edition and select **Import Franco.marker** in the launcher. Pick the archive in the system file picker. Import it once per edition and wait for the ready message. Back up your save and use a matching signature for in-place upgrades.
+- **Windows x64 B5-W1** — Extract to a new folder and run `HLEIG-Online.exe`. Choose **Import Franco.marker** or use **Locate game data** to select an extracted folder containing the marker. Both editions support campaign and LAN play.
+- **Android arm64 v69** — Install the APK for your edition and select **Import Franco.marker** in the launcher. Pick the archive in the system file picker. Import it once per edition and wait for the ready message. Back up your save and use a matching signature for in-place upgrades. Version 69 uses the v46 development certificate with debugging disabled. Choose Update for the same v46 edition. The .beta and .rc apps remain separate. The v67 QA build uses a different signer. If installation fails, keep the existing app and its data, and record the exact error.
 - **iOS Godot AOT test build** — Sign the IPA yourself and keep file sharing enabled. Copy `Franco.marker` to the app root under **Files → On My iPhone → Dead Space Ignition Port**. Tap **Import Franco.marker** in the lobby. Keep existing saves. Requires iOS 16.3 or later.
 
 **Controllers and vibration** — Controller vibration defaults to on. Device vibration defaults to off. With the assistant enabled, click both sticks on Windows or use MODE on Android if the controller sends that key.
@@ -28,7 +28,7 @@ See [How to get Franco.marker](https://github.com/SomJsA/HLEIG-Franco-Tools/blob
 <a id="campaign"></a>
 ## Campaign and assistant
 
-The following steps use Android Godot B5. To start on Android Xbox, select **Start game**. The launcher follows the system language.
+The following steps use Android Godot v69. To start on Android Xbox, select **Start game**. The launcher follows the system language.
 
 1. Tap **Play Campaign**. At the title, tap **Start** near the bottom of the screen. On **CREATE SAVE**, choose **Create new game data**, press the green **A** button and wait for **SUCCESS**.
 2. Choose **Ignition**. Select **Continue** if you have a save. To take a break, use **Pause** in the game, then choose **Resume Game** in the pause menu.
@@ -68,7 +68,7 @@ Both editions track viewed scenes and played minigames. Old saves do not automat
 
 ### Windows assistant and chapter tabs preview
 
-Start either Windows B5 edition from `HLEIG-Online.exe`.
+Start either Windows B5-W1 edition from `HLEIG-Online.exe`.
 
 1. Tick **Enable assistant** and select **Play campaign**. To browse first, open **Story tree** from the launcher and close it when finished.
 2. Press **F7** in the game and choose **Open Story Tree**. Choose a chapter on the top row. Chapter 2 has routes 2A and 2B. Chapter 3 has routes 3A through 3D. Changing tabs moves the view. When you return to a chapter, the tree remembers the last route you viewed in this session.

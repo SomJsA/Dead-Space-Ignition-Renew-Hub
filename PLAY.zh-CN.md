@@ -17,8 +17,8 @@
 
 程序和游戏数据分开。两个前端可以使用同一份 `Franco.marker`。升级程序前先导出存档，保留原数据包。存档、凭据和联机资料由各端分别保存。
 
-- **Windows x64 B5**　完整解压到新目录，运行 `HLEIG-Online.exe`。首次点「导入 Franco.marker」。如果已解压，选「选择已有游戏数据」并指向含标记文件的目录。两版都支持战役和局域网。
-- **Android arm64 B5**　安装对应 APK，从启动器选「导入 Franco.marker」，通过系统文件选择器选包。两版各导入一次，等游戏数据就绪再启动。覆盖升级需同签名。先备份旧存档。
+- **Windows x64 B5-W1**　完整解压到新目录，运行 `HLEIG-Online.exe`。首次点「导入 Franco.marker」。如果已解压，选「选择已有游戏数据」并指向含标记文件的目录。两版都支持战役和局域网。
+- **Android arm64 v69**　安装对应 APK，从启动器选「导入 Franco.marker」，通过系统文件选择器选包。两版各导入一次，等游戏数据就绪再启动。覆盖升级需同签名。先备份旧存档。 v69 沿用 v46 的开发证书，已关闭应用调试。同版 v46 请选择「更新」。.beta 和 .rc 可独立保留。v67 QA 签名不同，无法直接覆盖。若安装失败，请保留现有应用及数据，记录报错原文。
 - **iOS Godot AOT 测试版**　使用有效签名自行安装 IPA，保留文件共享。在「文件」→「我的 iPhone」→「Dead Space Ignition Port」根目录复制完整的 `Franco.marker`，回大厅点「导入 Franco.marker」。保留已有的 `Saves`。需要 iOS 16.3 或更高版本。
 
 **手柄与振动**　手柄振动默认开启，设备振动默认关闭。Windows 启用助手后同时按两根摇杆，Android 可用手柄 MODE 键（取决于设备）打开助手。
@@ -28,7 +28,7 @@
 <a id="campaign"></a>
 ## 单人战役与助手
 
-以下以 Android Godot B5 为例。中文界面点「游戏」→「进入战役」。Xbox 版点「启动游戏」。界面语言可随系统设置切换。
+以下以 Android Godot v69 为例。中文界面点「游戏」→「进入战役」。Xbox 版点「启动游戏」。界面语言可随系统设置切换。
 
 1. 点 **Play Campaign**。看到 **PRESS START** 后，点屏幕底部的 **Start**。首次游玩在 **CREATE SAVE** 选 **Create new game data**，按绿色 **A** 确认。等到 **SUCCESS** 再继续。
 2. 进入 **Ignition**。已有进度时选择 **Continue**。需要暂停时用游戏内的 **Pause**，在原生暂停菜单选 **Resume Game** 继续。
@@ -68,7 +68,7 @@
 
 ### Windows 助手与章节切换预览
 
-两个 Windows B5 版本均从 `HLEIG-Online.exe` 进入。
+两个 Windows B5-W1 版本均从 `HLEIG-Online.exe` 进入。
 
 1. 勾选「启用助手」再点「开始战役」。只想浏览时，直接点「剧情树」，看完关闭。
 2. 进游戏按 **F7**，点 **打开剧情树**。在上排选第一至第四章。第二章再选 2A 或 2B，第三章再选 3A 至 3D。切换章节只移动视图，回到刚才那章时会记住本次查看的路线。
