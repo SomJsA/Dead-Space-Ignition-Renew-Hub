@@ -25,9 +25,9 @@ Registration requires a unique username and password and sends no email. Verify 
 
 ## 1. 准备 · Prerequisites
 
-下载 [Test 1 服务端 ZIP](https://github.com/SomJsA/HLEIG-Ignition-Private-Server/releases/download/community-server-test-1/HLEIG-Community-Server-Test-1.zip)，核对下方 SHA-256，在新目录解压。以下命令适用于 Linux。已有服务升级请先跳到第 5 节。
+下载 [Test 1 服务端 ZIP](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Server/releases/download/community-server-test-1/HLEIG-Community-Server-Test-1.zip)，核对下方 SHA-256，在新目录解压。以下命令适用于 Linux。已有服务升级请先跳到第 5 节。
 
-Download the [Test 1 server archive](https://github.com/SomJsA/HLEIG-Ignition-Private-Server/releases/download/community-server-test-1/HLEIG-Community-Server-Test-1.zip), check the SHA-256 below and extract into a new directory. Commands assume Linux. For an upgrade, start at section 5.
+Download the [Test 1 server archive](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Server/releases/download/community-server-test-1/HLEIG-Community-Server-Test-1.zip), check the SHA-256 below and extract into a new directory. Commands assume Linux. For an upgrade, start at section 5.
 
 ```text
 6a6f23e4898cd7329827f5c63f806b1b76f144d7fb12ac6007b57bd28f2b71c1
@@ -165,4 +165,4 @@ docker compose ps
 
 For a software rollback, rebuild the previous `stats` from its old directory using the same project and data volume. With option B, stop the API and back up the whole `data/` directory before switching programs under the original account and paths. Decide separately whether to restore data. Stop writes and use the complete set of SQLite files. Restoring loses changes made since the backup.
 
-[部署细节 / Deployment notes](https://github.com/SomJsA/HLEIG-Ignition-Private-Server/blob/community-server-test-1/deploy/README.zh-CN.md) · [房间协议 / Room API](https://github.com/SomJsA/HLEIG-Ignition-Private-Server/blob/community-server-test-1/ROOM_API.md)
+[部署细节 / Deployment notes](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Server/blob/community-server-test-1/deploy/README.zh-CN.md) · [房间协议 / Room API](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Server/blob/community-server-test-1/ROOM_API.md)

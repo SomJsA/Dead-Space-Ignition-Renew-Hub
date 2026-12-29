@@ -24,7 +24,7 @@
 
 **手柄与振动**　手柄振动默认开启，设备振动默认关闭。Windows 启用助手后同时按两根摇杆，Android 可用手柄 MODE 键（取决于设备）打开助手。
 
-自制工具和文件结构见 [How to get Franco.marker](https://github.com/SomJsA/HLEIG-Franco-Tools/blob/main/HOW_TO_GET_FRANCO.md)。只使用自己有权使用的原文件。
+自制工具和文件结构见 [How to get Franco.marker](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Franco-Tools/blob/main/HOW_TO_GET_FRANCO.md)。只使用自己有权使用的原文件。
 
 <a id="campaign"></a>
 ## 单人战役与助手

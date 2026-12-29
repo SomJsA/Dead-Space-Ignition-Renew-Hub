@@ -24,7 +24,7 @@ Both editions use the same `Franco.marker`. Each edition stores progress and cre
 
 **Controllers and vibration** — Controller vibration defaults to on. Device vibration defaults to off. With the assistant enabled, click both sticks on Windows or use MODE on Android if the controller sends that key.
 
-See [How to get Franco.marker](https://github.com/SomJsA/HLEIG-Franco-Tools/blob/main/HOW_TO_GET_FRANCO.md) to prepare a package from game files you have permission to use.
+See [How to get Franco.marker](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Franco-Tools/blob/main/HOW_TO_GET_FRANCO.md) to prepare a package from game files you have permission to use.
 
 <a id="campaign"></a>
 ## Campaign and assistant
