@@ -7,9 +7,9 @@
 
 Choose the **Port** for the original renderer, or **Godot** for a rebuilt front end using the same game logic. Download the **Server** only if you want to host rooms or leaderboards.
 
-## Public test candidate · Windows B5-W1 / Android v69
+## R0.8 · Public test build · Windows B5-W1 / Android v69
 
-**公开测试候选 / Public test candidate.**
+**R0.8 公开测试版 / R0.8 public test build.**`n`n问题反馈、整理和修复可能需要一周左右。`nBug triage and fixes may take up to one week.
 
 这些测试构建现已公开，可直接下载。
 These test builds are public and can be downloaded directly.
@@ -43,3 +43,4 @@ These test builds are public and can be downloaded directly.
 
 非官方社区项目。游戏、商标和原始素材归各自权利人所有。
 Unofficial community project. The game, trademarks and original assets belong to their respective owners.
+

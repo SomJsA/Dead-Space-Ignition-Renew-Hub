@@ -1,4 +1,4 @@
-# Windows B5-W1 · Android v69
+# R0.8 · Windows B5-W1 · Android v69
 
 [下载 / Downloads](README.md) · [安装与联机](PLAY.zh-CN.md) · [Player guide](PLAY.md)
 
@@ -33,3 +33,4 @@ Each SHA256SUMS.txt covers the Windows ZIP, Android APK and B5 source overlay fo
 实测范围为隔离环境新装、签名校验和启动器冷启。该候选使用新的公开候选签名，不能覆盖旧签名安装。实机验证与存档迁移不在本轮范围内。
 
 The isolated environment verified fresh installs, signature checks and launcher cold starts. This candidate uses a new public-candidate signer and cannot update an older differently signed install. Physical-device tests and save migration are outside this round.
+
