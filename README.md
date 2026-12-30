@@ -7,7 +7,7 @@
 
 Choose the **Port** for the original renderer, or **Godot** for a rebuilt front end using the same game logic. Download the **Server** only if you want to host rooms or leaderboards.
 
-## R0.8 · Public test build · Windows B5-W1 / Android v69
+## R0.8 · Public test build · Windows B5-W1 / Android v69 / iOS B5-I1
 
 **R0.8 公开测试版 / R0.8 public test build**
 
@@ -24,6 +24,8 @@ These test builds are public and can be downloaded directly.
 | **godotremake** · Godot 版 / Godot front end | [Windows x64 · W1](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-windows-x64-B5-W1-public.zip) · [Android arm64 · v69](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-android-arm64-R0.8.apk) · [SHA-256](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/R0.8-SHA256SUMS.txt) | [说明 / Release](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/tag/lan-test-build-5-w1-a69) · [源码 / Source](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/tree/test-build-5-w1-a69/B5) · [增量 ZIP / Overlay](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-R0.8-Source.zip) |
 | **自建服务器** · Community server | [Python 3.10+ · Test 1](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Server/releases/download/community-server-test-1/HLEIG-Community-Server-Test-1.zip) · [部署 / Setup](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Server/blob/community-server-test-1/SOURCE_RELEASE.md) | [对应源码 / Source](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Server/tree/community-server-test-1) · [版本 / Releases](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Server/releases) |
 | **Franco 数据工具** · Data builder | [Python 3.10+ · v0.2.0](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Franco-Tools/releases/tag/v0.2.0) | [How to get `Franco.marker`](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Franco-Tools/blob/main/HOW_TO_GET_FRANCO.md) · [源码 / Source](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Franco-Tools/tree/v0.2.0) |
+
+**GodotRemake · iOS 16.3+**　[自签测试 IPA / Unsigned test IPA](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-ios-arm64-R0.8-unsigned.ipa) · [安装及导入 / Install & import](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/INSTALL-iOS.md) · [SHA-256](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/SHA256SUMS-iOS-R0.8.txt)
 
 [玩家手册 · 导入数据、战役和联机](PLAY.zh-CN.md)　·　[Player guide](PLAY.md)　·　[服主手册 / Hosting](HOST.md)　·　[下载校验与版本说明 / Checksums & build notes](BUILDS.md)
 

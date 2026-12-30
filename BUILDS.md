@@ -1,4 +1,4 @@
-# R0.8 · Windows B5-W1 · Android v69
+# R0.8 · Windows B5-W1 · Android v69 · iOS B5-I1
 
 [下载 / Downloads](README.md) · [安装与联机](PLAY.zh-CN.md) · [Player guide](PLAY.md)
 
@@ -34,3 +34,14 @@ Each SHA256SUMS.txt covers the Windows ZIP, Android APK and B5 source overlay fo
 两版的 Android versionCode 为 69，安装包内的 versionName 为 `0.4.0-rc.2`。已安装同应用 ID、同签名的旧版 Port 时，可覆盖更新。GodotRemake 的较早 R0.8 APK 使用过另一张证书。若已安装该版本，请先备份存档，再全新安装当前 APK。实机更新及存档迁移待验。
 
 Both Android packages have versionCode 69 and versionName `0.4.0-rc.2`. Earlier Port builds can update in place when the app ID and signing certificate match. The earlier GodotRemake R0.8 APK had a different signer. Back up your save before a fresh install of this APK. On-device upgrades and save migration remain unverified.
+
+## iOS · GodotRemake
+
+| 文件 / File | 字节 / Bytes | SHA-256 |
+| --- | ---: | --- |
+| [somjs-dead-space-ignition-godotremake-ios-arm64-R0.8-unsigned.ipa](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-ios-arm64-R0.8-unsigned.ipa) | 158,837,885 | `194c6e844dda38dff90252338ca8fe693077d51a68b990ac7b5d1697102c22c2` |
+| [SHA256SUMS-iOS-R0.8.txt](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/SHA256SUMS-iOS-R0.8.txt) | 133 | `c77b3f4407ca74c201ace5f22615c0ce9813fbb0666f4e39a0c79eb7270b1969` |
+
+未签名 arm64 AOT 测试包，支持 iOS 16.3+。应用 ID 为 `org.somjs.hleig.godot`，显示版本为 1.0.0，构建号为 1.0.1。
+
+Unsigned arm64 AOT test build for iOS 16.3 or later. App ID `org.somjs.hleig.godot`, version 1.0.0, build 1.0.1. [安装与导入 / Installation and import](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/INSTALL-iOS.md)
