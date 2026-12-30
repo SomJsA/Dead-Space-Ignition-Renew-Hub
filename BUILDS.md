@@ -19,18 +19,18 @@ Each SHA256SUMS.txt covers the Windows ZIP, Android APK and B5 source overlay fo
 
 | 文件 / File | 字节 / Bytes | SHA-256 |
 | --- | ---: | --- |
-| [PUBLIC-SHA256SUMS.txt](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/PUBLIC-SHA256SUMS.txt) | 750 | `1c5bb739c7df6e9957f10b5708c1ab97790812f7d8c17dca73f085d9d111bd13` |
-| [somjs-dead-space-ignition-godotremake-public-Source.zip](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-public-Source.zip) | 463,167 | `ec300844fd3385d140a8b4b43740a4155269949ac6cce8a1ffb75ce8550029e8` |
+| [R0.8-SHA256SUMS.txt](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/R0.8-SHA256SUMS.txt) | 382 | `109b85f25d9ae2314c18c85501eddeb71f68653f05b24b957a94e4df1caa2d01` |
+| [somjs-dead-space-ignition-godotremake-R0.8-Source.zip](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-R0.8-Source.zip) | 461,114 | `add515cb1df7271c9a807234a1b5dd73e47509f13bff773467a62bf43e8a5686` |
 | [somjs-dead-space-ignition-godotremake-android-arm64-public.apk](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-android-arm64-public.apk) | 158,314,342 | `9eb5077c013be75f2a402e3d7e568bab4bd3e1adecf6c5a7a8d6f3a0f7adbca6` |
 | [somjs-dead-space-ignition-godotremake-windows-x64-B5-W1-public.zip](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-windows-x64-B5-W1-public.zip) | 266,148,918 | `07e9af27e2ceb1262934229a179b8724b7a747f5e8920e48fab85e709b41c63b` |
 
 ## Android
 
-**port**　`org.somjs.hleig.xbox360`　·　**godotremake**　`org.somjs.hleig.godot`
+| 版本 / Edition | 应用 ID / Application ID | 签名证书 SHA-256 / Signing certificate SHA-256 |
+| --- | --- | --- |
+| port | `org.somjs.hleig.xbox360` | `b5f980624e39e2d41e5a10e09aa2b51e5ef85896840308aa2d25d12894f14fab` |
+| godotremake | `org.somjs.hleig.godot` | `678bc77f55e04c5fda6e21d9ae1cf25603646732e06d7dd850ee0ff44ee4c98e` |
 
-开发签名证书 / Development certificate SHA-256　`678bc77f55e04c5fda6e21d9ae1cf25603646732e06d7dd850ee0ff44ee4c98e`
+两版的 Android versionCode 为 69，安装包内的 versionName 为 `0.4.0-rc.2`。已安装同应用 ID、同签名的旧版 Port 时，可覆盖更新。旧版本若使用不同签名，需先备份存档再全新安装。实机更新及存档迁移待验。
 
-实测范围为隔离环境新装、签名校验和启动器冷启。该候选使用新的公开候选签名，不能覆盖旧签名安装。实机验证与存档迁移不在本轮范围内。
-
-The isolated environment verified fresh installs, signature checks and launcher cold starts. This candidate uses a new public-candidate signer and cannot update an older differently signed install. Physical-device tests and save migration are outside this round.
-
+Both Android packages have versionCode 69 and versionName `0.4.0-rc.2`. Earlier Port builds can update in place when the app ID and signing certificate match. For an installation with a different signer, back up your save before a fresh install. On-device upgrades and save migration remain unverified.
