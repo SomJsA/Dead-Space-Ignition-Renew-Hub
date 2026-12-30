@@ -19,7 +19,7 @@
 
 - **Windows x64 B5-W1**　完整解压到新目录，运行 `HLEIG-Online.exe`。首次点「导入 Franco.marker」。如果已解压，选「选择已有游戏数据」并指向含标记文件的目录。两版都支持战役和局域网。
 - **Android arm64 v69**　安装对应 APK，从启动器选「导入 Franco.marker」，通过系统文件选择器选包。两版各导入一次，等游戏数据就绪再启动。公开候选 Godot APK 需要全新安装，port 同签名版本才可覆盖升级。先备份旧存档。
- 公开候选 Godot APK 使用新的公开证书，需要全新安装。port APK 仍沿用 v46 开发证书。同版 port v46 可选择「更新」。.beta、.rc 和旧 QA 包独立保留。若安装失败，请保留现有应用及数据，记录报错原文。
+ GodotRemake 现用固定发布证书。装过签名不同的早期测试包或旧 R0.8 的玩家，需要先导出存档，再全新安装。port APK 仍沿用 v46 开发证书。同版 port v46 可选择「更新」。.beta、.rc 和旧 QA 包独立保留。若安装失败，请保留现有应用及数据，记录报错原文。
 - **iOS Godot AOT 测试版**　使用有效签名自行安装 IPA，保留文件共享。在「文件」→「我的 iPhone」→「Dead Space Ignition Port」根目录复制完整的 `Franco.marker`，回大厅点「导入 Franco.marker」。保留已有的 `Saves`。需要 iOS 16.3 或更高版本。
 
 **手柄与振动**　手柄振动默认开启，设备振动默认关闭。Windows 启用助手后同时按两根摇杆，Android 可用手柄 MODE 键（取决于设备）打开助手。
