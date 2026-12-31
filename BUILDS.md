@@ -1,4 +1,19 @@
-# R0.8 · Windows B5-W1 · Android v69 · iOS B5-I1
+# 下载与校验 · Downloads and checksums
+
+## [GodotRemake 0.96 测试版 / Test build](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/tag/v0.96)
+
+[Windows x64](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/v0.96/somjs-dead-space-ignition-godotremake-windows-x64-0.96.zip) · [Android arm64](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/v0.96/somjs-dead-space-ignition-godotremake-android-arm64-0.96.apk) · [iOS 16.3+ arm64](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/v0.96/somjs-dead-space-ignition-godotremake-ios-arm64-0.96-unsigned.ipa) · [iOS 安装 / Installation](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/v0.96/INSTALL-iOS-0.96.md)
+
+| 文件 / File | 字节 / Bytes | SHA-256 |
+| --- | ---: | --- |
+| [0.96-SHA256SUMS.txt](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/v0.96/0.96-SHA256SUMS.txt) | 572 | `0cf8986f5a16f6f1342c965234d91be5bc1f13b234733e7b778ee8a08c0438d5` |
+| [INSTALL-iOS-0.96.md](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/v0.96/INSTALL-iOS-0.96.md) | 2,773 | `cad487df602a86f34ba0c8650cdd5578a11e2886b63fbf88082e5f006390c093` |
+| [godotremake-0.96-source-overlay.zip](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/v0.96/godotremake-0.96-source-overlay.zip) | 504,103 | `a4b7ea1273a4d80c5ba59a85a3f71131b1ff18521f8681779ccfc734555b856d` |
+| [somjs-dead-space-ignition-godotremake-android-arm64-0.96.apk](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/v0.96/somjs-dead-space-ignition-godotremake-android-arm64-0.96.apk) | 160,742,604 | `e555fa609fafb56d1ec73a5a188748d4b3f0a6de9219f3f7e0684cf7ef774025` |
+| [somjs-dead-space-ignition-godotremake-ios-arm64-0.96-unsigned.ipa](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/v0.96/somjs-dead-space-ignition-godotremake-ios-arm64-0.96-unsigned.ipa) | 159,238,461 | `9f8e876e7f22d5a9ed31d985b1b2de50deaea6da245e3c912bd6c7d4037f1c2e` |
+| [somjs-dead-space-ignition-godotremake-windows-x64-0.96.zip](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/v0.96/somjs-dead-space-ignition-godotremake-windows-x64-0.96.zip) | 268,520,526 | `4d36e5d465900c480bb3db918650d1d659e814987a331ed5367bd8f71b52e2ab` |
+
+## R0.8 · Windows B5-W1 · Android v69 · iOS B5-I1
 
 [下载 / Downloads](README.md) · [安装与联机](PLAY.zh-CN.md) · [Player guide](PLAY.md)
 
