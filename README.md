@@ -7,6 +7,8 @@
 
 Choose the **Port** for the original renderer, or **Godot** for a rebuilt front end using the same game logic. Download the **Server** only if you want to host rooms or leaderboards.
 
+[GodotRemake RC8.1 测试版 / Test build](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/tag/rc8.1) · Windows x64 / Android arm64 / iOS arm64
+
 ## R0.8 · Public test build · Windows B5-W1 / Android v69 / iOS B5-I1
 
 **R0.8 公开测试版 / R0.8 public test build**
