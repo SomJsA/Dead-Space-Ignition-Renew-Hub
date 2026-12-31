@@ -2,16 +2,17 @@
 
 [下载 / Downloads](README.md) · [安装与联机](PLAY.zh-CN.md) · [Player guide](PLAY.md)
 
-移植版仅提供 Windows x64 PC 版，推荐使用手柄。两版分别提供程序和源码的 SHA-256 清单。可在 PowerShell 运行 `Get-FileHash -Algorithm SHA256 -LiteralPath '文件名'` 核对下载。
+两版的 SHA256SUMS.txt 各列出 Windows ZIP、Android APK 和 B5 源码增量 ZIP。可在 PowerShell 运行 `Get-FileHash -Algorithm SHA256 -LiteralPath '文件名'` 核对下载。
 
-Port is only available for Windows x64 PCs. We recommend a gamepad. Each edition has its own list of checksums for the downloads and source overlay. In PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath 'filename'` and compare the result.
+Each SHA256SUMS.txt covers the Windows ZIP, Android APK and B5 source overlay for one edition. In PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath 'filename'` and compare the result.
 
 ## [port](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Port/releases/tag/lan-test-build-5-w1-a69)
 
 | 文件 / File | 字节 / Bytes | SHA-256 |
 | --- | ---: | --- |
-| [somjs-dead-space-ignition-port-B5-W1-A69-SHA256SUMS.txt](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Port/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-port-B5-W1-A69-SHA256SUMS.txt) | 237 | `66ec2bf6ca37adf2ddc8ae630b1d5741221284247d9165cb9dfc464b7d5bf07e` |
+| [somjs-dead-space-ignition-port-B5-W1-A69-SHA256SUMS.txt](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Port/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-port-B5-W1-A69-SHA256SUMS.txt) | 360 | `8c7ba81434fd1540a4a8079babf47f15b5273790bcad65c39cecd0c535213419` |
 | [somjs-dead-space-ignition-port-B5-W1-A69-Source.zip](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Port/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-port-B5-W1-A69-Source.zip) | 314,679 | `098c1eb8029b283d82866569d8d6e1efcd4044005e5a4216770c642097347264` |
+| [somjs-dead-space-ignition-port-android-arm64-rc2-v69.apk](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Port/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-port-android-arm64-rc2-v69.apk) | 26,719,793 | `0bef63b665c122fb0e9c8958ce0d1116bc2c3bdf75ffada6d538d1fac3844cc8` |
 | [somjs-dead-space-ignition-port-windows-x64-B5-W1.zip](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Port/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-port-windows-x64-B5-W1.zip) | 61,369,093 | `197bf935eae6ab0389ad49669f04b748184ac1e8e21fea11101026cb4805b711` |
 
 ## [godotremake](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/tag/lan-test-build-5-w1-a69)
@@ -30,9 +31,9 @@ Port is only available for Windows x64 PCs. We recommend a gamepad. Each edition
 | port | `org.somjs.hleig.xbox360` | `b5f980624e39e2d41e5a10e09aa2b51e5ef85896840308aa2d25d12894f14fab` |
 | godotremake | `org.somjs.hleig.godot` | `e485cd27453996aa48700075dda7fad3bc5ff40788a2aa61cbd69db12736d792` |
 
-GodotRemake 的 Android versionCode 为 69，安装包内的 versionName 为 `0.4.0-rc.2`。GodotRemake 的较早 R0.8 APK 使用过另一张证书。若已安装该版本，请先备份存档，再全新安装当前 APK。实机更新及存档迁移待验。
+两版的 Android versionCode 为 69，安装包内的 versionName 为 `0.4.0-rc.2`。已安装同应用 ID、同签名的旧版 Port 时，可覆盖更新。GodotRemake 的较早 R0.8 APK 使用过另一张证书。若已安装该版本，请先备份存档，再全新安装当前 APK。实机更新及存档迁移待验。
 
-The GodotRemake Android package has versionCode 69 and versionName `0.4.0-rc.2`. The earlier GodotRemake R0.8 APK had a different signer. Back up your save before a fresh install of this APK. On-device upgrades and save migration remain unverified.
+Both Android packages have versionCode 69 and versionName `0.4.0-rc.2`. Earlier Port builds can update in place when the app ID and signing certificate match. The earlier GodotRemake R0.8 APK had a different signer. Back up your save before a fresh install of this APK. On-device upgrades and save migration remain unverified.
 
 ## iOS · GodotRemake
 

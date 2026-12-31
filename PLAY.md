@@ -18,17 +18,18 @@
 Both editions use the same `Franco.marker`. Each edition stores progress and credentials separately. Keep a copy of the data package and export your save before upgrading.
 
 - **Windows x64 B5-W1** — Extract to a new folder and run `HLEIG-Online.exe`. Choose **Import Franco.marker** or use **Locate game data** to select an extracted folder containing the marker. Both editions support campaign and LAN play.
-- **Android arm64 · GodotRemake** — Install the APK, choose **Import Franco.marker**, then select the package in the system file picker. The game reuses the data on later launches. Earlier builds may use a different signing key. Export your save before upgrading. If an update fails, keep the existing app and data and record the exact error.
+- **Android arm64 v69** — Install the APK for your edition and select **Import Franco.marker** in the launcher. Pick the archive in the system file picker. Import it once per edition and wait for the ready message. Back up your save before installing.
+ GodotRemake now uses a dedicated release certificate. If you installed an earlier test APK or the first R0.8 APK with a different signer, export your save before a fresh install. The port APK retains the v46 development signer. The .beta, .rc and older QA apps remain separate. If installation fails, keep the existing app and its data, and record the exact error.
 - **iOS GodotRemake AOT test build** — Requires iOS 16.3 or later. Self-sign the [unsigned IPA](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-ios-arm64-R0.8-unsigned.ipa) for direct installation, or import it in LiveContainer with JIT-Less mode set up. In the lobby, use **Import Franco.marker** after copying it into the app’s Documents folder, or use **Import via Wi-Fi** from a computer on the same trusted local network. [Full iOS instructions](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/INSTALL-iOS.md)
 
-**Controllers and vibration** — Port is for Windows x64 PCs only. We recommend connecting a gamepad before you launch it. Controller vibration defaults to on. Device vibration defaults to off. With the assistant enabled, click both sticks on Windows or use MODE on Android if the controller sends that key.
+**Controllers and vibration** — Controller vibration defaults to on. Device vibration defaults to off. With the assistant enabled, click both sticks on Windows or use MODE on Android if the controller sends that key.
 
 See [How to get Franco.marker](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Franco-Tools/blob/main/HOW_TO_GET_FRANCO.md) to prepare a package from game files you have permission to use.
 
 <a id="campaign"></a>
 ## Campaign and assistant
 
-The following steps use Android Godot v69. The launcher follows the system language.
+The following steps use Android Godot v69. To start on Android Xbox, select **Start game**. The launcher follows the system language.
 
 1. Tap **Play Campaign**. At the title, tap **Start** near the bottom of the screen. On **CREATE SAVE**, choose **Create new game data**, press the green **A** button and wait for **SUCCESS**.
 2. Choose **Ignition**. Select **Continue** if you have a save. To take a break, use **Pause** in the game, then choose **Resume Game** in the pause menu.
