@@ -18,18 +18,17 @@
 程序和游戏数据分开。两个前端可以使用同一份 `Franco.marker`。升级程序前先导出存档，保留原数据包。存档、凭据和联机资料由各端分别保存。
 
 - **Windows x64 B5-W1**　完整解压到新目录，运行 `HLEIG-Online.exe`。首次点「导入 Franco.marker」。如果已解压，选「选择已有游戏数据」并指向含标记文件的目录。两版都支持战役和局域网。
-- **Android arm64 v69**　安装对应 APK，从启动器选「导入 Franco.marker」，通过系统文件选择器选包。两版各导入一次，等游戏数据就绪再启动。公开候选 Godot APK 需要全新安装，port 同签名版本才可覆盖升级。先备份旧存档。
- GodotRemake 现用固定发布证书。装过签名不同的早期测试包或旧 R0.8 的玩家，需要先导出存档，再全新安装。port APK 仍沿用 v46 开发证书。同版 port v46 可选择「更新」。.beta、.rc 和旧 QA 包独立保留。若安装失败，请保留现有应用及数据，记录报错原文。
+- **Android arm64 · GodotRemake**　安装 APK，选择「导入 Franco.marker」，在系统文件选择器中打开数据包。首次导入完成后即可复用数据。早期测试版签名可能不同，升级前请导出存档。若更新失败，先保留原应用和数据，记下完整错误提示。
 - **iOS GodotRemake AOT 测试版**　需 iOS 16.3 或更高版本。[未签 IPA](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/somjs-dead-space-ignition-godotremake-ios-arm64-R0.8-unsigned.ipa) 可自行签名直装，也可在已设好免 JIT 的 LiveContainer 中导入。把完整的 `Franco.marker` 复制到本应用 Documents 后，在大厅点「导入 Franco.marker」，也可用同一可信局域网内的电脑走「Wi-Fi 导入」。[完整安装和导入说明](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/download/lan-test-build-5-w1-a69/INSTALL-iOS.md)
 
-**手柄与振动**　手柄振动默认开启，设备振动默认关闭。Windows 启用助手后同时按两根摇杆，Android 可用手柄 MODE 键（取决于设备）打开助手。
+**手柄与振动**　移植版仅支持 Windows x64 PC，推荐在启动游戏前接好手柄。手柄振动默认开启，设备振动默认关闭。Windows 启用助手后同时按两根摇杆，Android 可用手柄 MODE 键（取决于设备）打开助手。
 
 自制工具和文件结构见 [How to get Franco.marker](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Franco-Tools/blob/main/HOW_TO_GET_FRANCO.md)。只使用自己有权使用的原文件。
 
 <a id="campaign"></a>
 ## 单人战役与助手
 
-以下以 Android Godot v69 为例。中文界面点「游戏」→「进入战役」。Xbox 版点「启动游戏」。界面语言可随系统设置切换。
+以下以 Android Godot v69 为例。中文界面点「游戏」→「进入战役」。界面语言可随系统设置切换。
 
 1. 点 **Play Campaign**。看到 **PRESS START** 后，点屏幕底部的 **Start**。首次游玩在 **CREATE SAVE** 选 **Create new game data**，按绿色 **A** 确认。等到 **SUCCESS** 再继续。
 2. 进入 **Ignition**。已有进度时选择 **Continue**。需要暂停时用游戏内的 **Pause**，在原生暂停菜单选 **Resume Game** 继续。
