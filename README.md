@@ -49,6 +49,12 @@ These test builds are public and can be downloaded directly.
 - **服务副仓库 / Service repository**　[Community Server](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Server) contains the optional server.
 - **数据工具副仓库 / Data-tool repository**　[Franco Tools](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Franco-Tools) builds user-supplied marker data.
 
+## 开发历史 · Development history
+
+| 仓库 / Repository | 状态 / Status | 为什么停了？ / Why we moved on |
+| --- | --- | --- |
+| [Dead Space Ignition PS3 Port](https://github.com/SomJsA/Dead-Space-Ignition-PS3-Port) | **已废弃，归档只读**<br>Discontinued · Read-only | 这是我们开发初期走过的一条弯路。试过 PS3 静态重编译后，我们发现 Xbox 360 版更容易移植，就换了方向。这里只保留代码和研究记录，不提供可玩版本。<br>The PS3 port was an early detour. After trying static recompilation on PS3, we found the Xbox 360 version easier to port and switched tracks. This archive contains code and research notes only, with no playable build. |
+
 ## 开始前 · Before you play
 
 - **数据**　两个客户端共用你自行准备的 `Franco.marker`。程序包不含原版游戏数据。用 Franco Tools 校验 Xbox 360 原文件、转码和打包。它可选用与 Xbox 逐字节相同的 PS3 影片。两端分别保管存档和凭据。<br>
