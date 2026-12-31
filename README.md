@@ -11,7 +11,7 @@ Explore the story leading up to *Dead Space 2*. This hub brings together two com
 
 | 版本 / Edition | 平台 / Platforms | 特点与维护 / Features & support | 下载与源码 / Links |
 | --- | --- | --- | --- |
-| ⭐ **GodotRemake** | Windows x64<br>Android arm64<br>iOS 16.3+ arm64（需自签 / self-signing required） | 支持触控和游戏内助手，优先更新。<br>Touch controls, an in-game assistant and priority updates. | [下载 / Releases](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases) · [源码 / Source](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot) |
+| ⭐ **GodotRemake** | Windows x64<br>Android arm64<br>iOS 16.3+ arm64（需自签 / self-signing required） | 支持触控和游戏内助手，优先更新。<br>Touch controls, an in-game assistant and priority updates. | [0.96 测试版 / Test build](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases/tag/v0.96) · [下载 / Releases](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot/releases) · [源码 / Source](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Godot) |
 | **Port** · Xbox 360 前端版 | Windows x64 | 保留原版渲染，推荐手柄。**仅针对 [Issues](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Port/issues) 反馈的问题修复，不做常规更新。**<br>Original Xbox 360 rendering. Gamepad recommended. Fixes only for bugs reported through GitHub Issues. | [下载 / Releases](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Port/releases) · [源码 / Source](https://github.com/SomJsA/Dead-Space-Ignition-Renew-Port) |
 
 安装包、校验文件和更新说明见各版本的 Releases 页面。Bug 修复可能需要一周左右。  
